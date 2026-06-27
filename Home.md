@@ -6,4 +6,4 @@ Através do desenvolvimento deste projeto, a equipe adquiriu conhecimentos e rea
 - Revisão sistemática de artigos acadêmicos a fim de adquirir referencial teórico ([[Referencial Teórico]]);
 - Elaboração de relatório técnico com os resultados de testes caixa preta realizados para validação do sistema ([[Relatório de Testes Caixa Preta]]);
 - Criação de testes automatizados para validar funcionalidades do sistema e garantir que novos desenvolvimentos não removam comportamentos ([Arquivo com testes automatizados](https://github.com/julianicioli/Knapsack-Problem/blob/main/test_mochila.py));
-- Configuração de de uma pipeline de Integração e Entrega Contínua para instalar as dependências do projeto, executar os testes automatizados e compactar o projeto para uma distribuição ([Configuração da pipeline](https://github.com/julianicioli/Knapsack-Problem/blob/main/.github/workflows/python-app.yml))
+- Configuração de de uma pipeline de Integração e Entrega Contínua para instalar as dependências do projeto, executar os testes automatizados e compactar o projeto para uma distribuição ([[Pipeline de Integração e Entrega Contínua]])
