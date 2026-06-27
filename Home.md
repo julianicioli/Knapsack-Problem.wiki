@@ -2,4 +2,5 @@ Este projeto foi desenvolvido na disciplina de Integração e Entrega Contínua,
 
 Através do desenvolvimento deste projeto, a equipe adquiriu conhecimentos e realizou avanços em diversas áreas de conhecimento, todas as quais culminaram em uma aplicação prática neste repositório. São elas:
 
-- Revisão sistemática de artigos acadêmicos a fim de adquirir referencial teórico ([[Referencial Teórico]])
+- Desenvolvimento de sistema web full-stack com aplicação do algoritmo de programação dinâmica "KnapSack" ([Código Fonte](https://github.com/julianicioli/Knapsack-Problem))
+- Revisão sistemática de artigos acadêmicos a fim de adquirir referencial teórico ([[Referencial Teórico]]);
