@@ -1,1 +1,5 @@
-Welcome to the Knapsack-Problem wiki!
+Este projeto foi desenvolvido na disciplina de Integração e Entrega Contínua, do 4º semestre do curso superior de Tecnólogo em Desenvolvimento de Software Multiplataforma pela FATEC "Ogari de Castro Pacheco", de Itapira - SP.
+
+Através do desenvolvimento deste projeto, a equipe adquiriu conhecimentos e realizou avanços em diversas áreas de conhecimento, todas as quais culminaram em uma aplicação prática neste repositório. São elas:
+
+- Revisão sistemática de artigos acadêmicos a fim de adquirir referencial teórico ([[Referencial Teórico]])
